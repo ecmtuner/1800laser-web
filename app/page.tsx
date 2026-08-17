@@ -115,6 +115,31 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── VIDEO ───────────────────────────────────────────────────────── */}
+      <section className="py-24 bg-[#050505]">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-xs font-semibold tracking-widest uppercase text-[#00E5FF] mb-4">See It In Action</p>
+          <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">
+            Watch Laser Cleaning Live
+          </h2>
+          <p className="text-[#888] text-lg mb-10 max-w-2xl mx-auto">
+            No chemicals. No abrasives. No surface damage. Just a focused laser beam that vaporizes contaminants on contact — graffiti, rust, paint, and more.
+          </p>
+          <div className="relative w-full rounded-2xl overflow-hidden border border-[#1e1e1e] shadow-2xl"
+            style={{ paddingTop: "56.25%", boxShadow: "0 0 60px rgba(0,229,255,0.08)" }}>
+            <iframe
+              className="absolute inset-0 w-full h-full"
+              src="https://www.youtube-nocookie.com/embed/ElAHAUH72HA?si=f-EfAT-UCMGzlxUL&controls=0&start=18"
+              title="Laser Cleaning in Action"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
+
       {/* ── WHY LASER ───────────────────────────────────────────────────── */}
       <section className="py-24 bg-[#080808]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
